@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="42edbc15-4be5-482d-90cb-d592f8ee0274" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../Assignment 5/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/notebook5/spark_basics.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/../Assignment 5/notebook5/spark_basics.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/data6/dataset.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/notebook6/.ipynb_checkpoints/spark-checkpoint.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/notebook6/spark.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/._SUCCESS.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/.part-00000-f64c529e-19db-403e-91ea-3047c175b26d-c000.csv.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/.part-00001-f64c529e-19db-403e-91ea-3047c175b26d-c000.csv.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/_SUCCESS" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/part-00000-f64c529e-19db-403e-91ea-3047c175b26d-c000.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/csv_output/part-00001-f64c529e-19db-403e-91ea-3047c175b26d-c000.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/._SUCCESS.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/.part-00000-639a174f-8c83-4f48-8d09-02cced7c7115-c000.snappy.parquet.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/.part-00001-639a174f-8c83-4f48-8d09-02cced7c7115-c000.snappy.parquet.crc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/_SUCCESS" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/part-00000-639a174f-8c83-4f48-8d09-02cced7c7115-c000.snappy.parquet" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 6/output6/output_parquet/part-00001-639a174f-8c83-4f48-8d09-02cced7c7115-c000.snappy.parquet" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3GOaNpDHj5H3YWpcYY5poRmxQCP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/hp/OneDrive/Desktop/Assignment/Assignment 8"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="42edbc15-4be5-482d-90cb-d592f8ee0274" name="Changes" comment="" />
+      <created>1783845032122</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783845032122</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
