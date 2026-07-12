@@ -1,0 +1,2 @@
+run_id,run_timestamp,layer,table_name,records_in,records_out,records_rejected,anomalies_detected,status,error_message
+00be95b3-220e-49fc-9250-8f1269125be2,2026-07-12 16:13:39,Bronze -> Silver -> Gold,TrustGuard Pipeline,12575,11362,0,0,SUCCESS,null

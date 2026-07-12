@@ -1,0 +1,26 @@
+customer_id,full_name,email,phone,gender,date_of_birth,city,state,registration_date,loyalty_tier,total_orders,is_active
+CUST_17,Aarav Reddy,aarav.reddy@gmail.com,+912426051309,M,1994-05-13,Bangalor,Karnataka,2025-01-05,Gold,26,true
+CUST_12,Aarav Singh,aarav.singh@gmail.com,+913813641560,Female,2021-11-19,Delhi,Delhi,2025-01-15,Silver,16,false
+CUST_22,Aarav Joshi,aarav.joshi@gmail.com,+911695051500,M,1998-11-18,Delhi,Delhi,2024-05-24,Gold,90,true
+CUST_04,Aarav Nair,aarav.nair@gmail.com,+915639622178,Female,1988-10-15,Delhi,Delhi,2024-09-11,Gold,38,true
+CUST_13,Aarav Iyer,null,+914180641320,Female,2012-04-13,Chennia,Tamil Nadu,2025-09-23,Platinum,86,true
+CUST_10,Vihaan Reddy,vihaan.reddy@gmail.com,+913023506675,M,1999-07-27,Delhi,Delhi,2026-01-30,Gold,8,true
+CUST_23,Vihaan Singh,vihaan.singh@gmail.com,+916730770871,FEMALE,2009-07-10,Bangalor,Karnataka,2026-06-17,Gold,29,true
+CUST_25,Vihaan Joshi,vihaan.joshi@gmail.com,+916465228014,Female,2011-04-01,Pune,Maharashtra,2026-06-22,Platinum,18,true
+CUST_01,Vihaan Nair,vihaan.nair@gmail.com,+914384216380,Female,2011-02-21,Bangalor,Karnataka,2025-01-05,Gold,48,true
+CUST_16,Vihaan Iyer,vihaan.iyer@gmail.com,+914052353750,Female,1992-04-16,Mumbai,Maharashtra,2023-11-28,Gold,40,true
+CUST_08,Aditya Reddy,aditya.reddy@gmail.com,+911992639278,Female,1989-10-16,Bangalor,Karnataka,2024-05-05,Silver,48,true
+CUST_14,Aditya Singh,aditya.singh@gmail.com,+916390621772,Female,2007-02-08,Delhi,Delhi,2024-07-05,Silver,12,false
+CUST_02,Aditya Joshi,null,+913795013601,M,2023-12-09,Delhi,Delhi,2025-04-20,Gold,88,false
+CUST_07,Aditya Nair,aditya.nair@gmail.com,+915589911817,Female,2007-04-13,Mumbai,Maharashtra,2024-11-28,Silver,20,true
+CUST_11,Aditya Iyer,aditya.iyer@gmail.com,+919656468700,Female,1995-07-21,Chennia,Tamil Nadu,2026-04-08,Platinum,49,true
+CUST_19,Sai Reddy,sai.reddy@gmail.com,+918145222806,Male,1987-11-18,Bangalor,Karnataka,2025-02-04,Silver,6,true
+CUST_09,Sai Singh,sai.singh@gmail.com,+913117280959,M,2013-05-15,Mumbai,Maharashtra,2025-11-02,Gold,20,true
+CUST_06,Sai Joshi,sai.joshi@gmail.com,+914815111622,Female,1998-11-01,Bangalor,Karnataka,2024-08-14,Platinum,30,false
+CUST_05,Sai Nair,sai.nair@gmail.com,+914990781177,Male,2023-10-09,Pune,Maharashtra,2024-12-24,Silver,15,true
+CUST_21,Sai Iyer,sai.iyer@gmail.com,+917216479568,M,2009-06-14,Bangalor,Karnataka,2026-01-22,Gold,45,true
+CUST_15,Arjun Reddy,arjun.reddy@gmail.com,+918866555684,Female,2001-10-01,Chennia,Tamil Nadu,2024-10-26,Platinum,44,false
+CUST_20,Arjun Singh,arjun.singh@gmail.com,+913879514348,M,2018-10-16,Chennia,Tamil Nadu,2025-07-18,Gold,30,true
+CUST_24,Arjun Joshi,arjun.joshi@gmail.com,+912473797664,M,1985-07-14,Bangalor,Karnataka,2024-06-24,Gold,31,true
+CUST_03,Arjun Nair,arjun.nair@gmail.com,+911436759117,Female,2011-04-15,Delhi,Delhi,2024-10-07,Platinum,15,true
+CUST_18,Arjun Iyer,arjun.iyer@gmail.com,+912279399146,Female,2009-12-04,Bangalor,Karnataka,2023-11-27,Silver,58,true

@@ -1,0 +1,12 @@
+Metric,Value
+Raw Transactions,12575
+Clean Transactions,11362
+Raw Customers,25
+Clean Customers,25
+Rejected Records,0
+Duplicate Transactions Removed,0
+Emails Fixed,2
+Loyalty Tier Fixed,1
+Anomalies Detected,0
+Data Quality Score,"Column<'round(*(/(clean_transactions, raw_transactions), 100), 2)'>%"
+Pipeline Status,SUCCESS

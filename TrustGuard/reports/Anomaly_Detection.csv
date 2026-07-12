@@ -1,0 +1,1 @@
+Transaction_ID,Customer_ID,Category,Item,Price_Per_Unit,Quantity,Total_Spent,Payment_Method,Location,Transaction_Date,Discount_Applied,full_name,email,phone,gender,date_of_birth,city,state,registration_date,loyalty_tier,total_orders,is_active,Anomaly_Type,Detected_On
